@@ -1,6 +1,6 @@
-# tgm — Run Multiple Telegram Desktop Instances on Linux
+# telefleet: Run Multiple Telegram Desktop Accounts on Linux
 
-Open **as many Telegram accounts as you want, side by side**, each in its own isolated window with its own login. One command to start, stop, list and monitor them.
+The command is `tgm`. Open **as many Telegram accounts as you want, side by side**, each in its own isolated window with its own login. One command to start, stop, list and monitor them.
 
 ```bash
 tgm start 1 2 3      # open three accounts
@@ -27,8 +27,8 @@ Telegram Desktop allows only one running copy per data folder. Two official flag
 ## Install
 
 ```bash
-git clone https://github.com/evortech/telegram-multi-instance.git
-cd telegram-multi-instance
+git clone https://github.com/evortech/telefleet.git
+cd telefleet
 ./install.sh
 ```
 
